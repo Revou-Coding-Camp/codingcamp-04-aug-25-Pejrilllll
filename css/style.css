@@ -149,34 +149,3 @@ body {
   color: var(--main-orange);
   font-weight: bold;
 }
-
-@media (max-width: 600px) {
-  .container {
-    padding: 12px 12px;
-  }
-  .todo-form {
-    flex-direction: column;
-    gap: 8px;
-  }
-  .input-text,
-  .input-date {
-    width: 100%;
-  }
-  .actions {
-    flex-direction: column;
-    gap: 8px;
-  }
-  .btn {
-    width: 100%;
-    box-sizing: border-box;
-  }
-  .todo-table th,
-  .todo-table td {
-    padding: 8px 4px;
-    font-size: 0.95rem;
-  }
-}
-
-.todo-table .btn + .btn {
-  margin-left: 6px;
-}
