@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do Website --Fajril--</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">To Do List Website</h1>
+      <form id="todo-form" class="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          class="input-text"
+          placeholder="Add a todo..."
+        />
+        <input type="date" id="date-input" class="input-date" />
+        <button type="submit" id="add-task-button" class="btn btn-blue">
+          Add To Do
+        </button>
+      </form>
+      <div class="actions">
+        <button id="filter-button" class="btn btn-yellow">Filter</button>
+        <button id="delete-all-button" class="btn btn-red">Delete All</button>
+      </div>
+      <table class="todo-table">
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="taskList"></tbody>
+      </table>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

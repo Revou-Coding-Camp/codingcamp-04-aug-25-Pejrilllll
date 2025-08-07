@@ -1,0 +1,163 @@
+:root {
+  --main-orange: #ff9800;
+  --navy: #1a2238;
+  --white: #ffffff;
+  --orange-dark: #fb8c00;
+  --navy-dark: #121829;
+  --gray: #9b8f8f;
+}
+
+body {
+  background: var(--navy);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background: var(--navy-dark);
+  border-radius: 14px;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  box-shadow: 0 0 25px 0 rgba(212, 124, 10, 0.2);
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: var(--main-orange);
+  letter-spacing: 1px;
+}
+
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input-text,
+.input-date {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--main-orange);
+  font-size: 1rem;
+  width: 40%;
+  background: var(--navy);
+  color: var(--gray);
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-text:focus,
+.input-date:focus {
+  border: 1.5px solid var(--orange-dark);
+}
+
+.input-text::placeholder {
+  color: var(--gray);
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-blue {
+  background: var(--navy);
+  color: var(--main-orange);
+  border: 2px solid var(--main-orange);
+}
+
+.btn-blue:hover {
+  background: var(--main-orange);
+  color: var(--navy);
+}
+
+.btn-yellow {
+  background: var(--main-orange);
+  color: var(--navy);
+  border: 2px solid var(--main-orange);
+}
+
+.btn-yellow:hover {
+  background: var(--orange-dark);
+  color: var(--white);
+}
+
+.btn-red {
+  background: #e53935;
+  color: var(--white);
+  border: 2px solid #e53935;
+}
+
+.btn-red:hover {
+  background: #b71c1c;
+  border-color: #b71c1c;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--navy);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.todo-table th,
+.todo-table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.todo-table th {
+  background: var(--navy-dark);
+  color: var(--main-orange);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.todo-table tr {
+  border-bottom: 1px solid var(--main-orange);
+}
+
+.todo-table tr:last-child {
+  border-bottom: none;
+}
+
+.status-done {
+  color: #43ea7c;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: var(--main-orange);
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 12px 2px;
+  }
+  .todo-form {
+    flex-direction: column;
+  }
+  .input-text,
+  .input-date {
+    width: 100%;
+  }
+}
